@@ -82,16 +82,7 @@ This project uses four CSV datasets:
 - % Score
 - Performance Category
 
-## 📸 Dashboard Screenshots
 
-### Page 1 – Academic Performance
-![Academic Performance](<IMG>)
-
-### Page 2 – Attendance & Behavior
-![Attendance & Behavior](<IMG>)
-
-### Page 3 – Individual Student Profile
-![Student Profile](<IMG>)
 
 ## 🎥 Project Demo Video
 [Click here to watch the project demonstration](VIDEO_LINK_HERE)
